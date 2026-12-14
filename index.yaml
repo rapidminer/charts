@@ -3,9 +3,9 @@ entries:
   rapidminer-aihub:
   - apiVersion: v2
     appVersion: 2609.0.1
-    created: "2026-11-24T11:51:23.596464182Z"
+    created: "2026-12-14T14:25:00.456532+01:00"
     description: A Helm chart for Altair AiHub
-    digest: eef5c731758c0167d59d6edd04713a8d226f92bac8c26e3ea400ed091fc6595a
+    digest: 839ef8d356f5940eab7c5af5b0cee685e9edf1677b47059757dfad6564483872
     name: rapidminer-aihub
     type: application
     urls:
@@ -13,7 +13,7 @@ entries:
     version: 2609.0.1
   - apiVersion: v2
     appVersion: 2026.1.2
-    created: "2026-11-24T11:51:23.591069694Z"
+    created: "2026-12-14T14:25:00.447137+01:00"
     description: A Helm chart for Altair AiHub
     digest: f6aeea8f8ddfcca499b47b4f2e10e893c7080bbdbe5fe8745d48cbe2624fade7
     name: rapidminer-aihub
@@ -23,7 +23,7 @@ entries:
     version: 2026.1.2
   - apiVersion: v2
     appVersion: 2026.1.1
-    created: "2026-11-24T11:51:23.585496105Z"
+    created: "2026-12-14T14:25:00.439072+01:00"
     description: A Helm chart for Altair AiHub
     digest: 0ae73f5ac2ba7185a5f724171542751f380e01db55ed93920d5b863fe0d2aca4
     name: rapidminer-aihub
@@ -33,7 +33,7 @@ entries:
     version: 2026.1.1
   - apiVersion: v2
     appVersion: 2026.0.3
-    created: "2026-11-24T11:51:23.579539069Z"
+    created: "2026-12-14T14:25:00.430985+01:00"
     description: A Helm chart for Altair AiHub
     digest: fffaf0d4c24470f76d050328b0f54917984de8f4daa47ae6b947d58db68f0e96
     name: rapidminer-aihub
@@ -43,7 +43,7 @@ entries:
     version: 2026.0.3
   - apiVersion: v2
     appVersion: 2026.0.2
-    created: "2026-11-24T11:51:23.574663889Z"
+    created: "2026-12-14T14:25:00.424062+01:00"
     description: A Helm chart for Altair AiHub
     digest: ea62627a8b53b843c01473bb68a1c37ba5ac171712b05c94be227543b5e1ff29
     name: rapidminer-aihub
@@ -53,7 +53,7 @@ entries:
     version: 2026.0.2
   - apiVersion: v2
     appVersion: 2026.0.0
-    created: "2026-11-24T11:51:23.568508588Z"
+    created: "2026-12-14T14:25:00.417621+01:00"
     description: A Helm chart for Altair AiHub
     digest: 0f4f024e21581dc0f22a4ddde7921cf413a4ecaec0fdd8698eb6f76e50afda45
     name: rapidminer-aihub
@@ -63,7 +63,7 @@ entries:
     version: 2026.0.0
   - apiVersion: v2
     appVersion: 2025.1.1
-    created: "2026-11-24T11:51:23.563890846Z"
+    created: "2026-12-14T14:25:00.409834+01:00"
     description: A Helm chart for Altair AiHub
     digest: f28a5b4e1c36e4b33397975acb4d5506fb2b01bd34d348be7adcd7733c2a54f1
     name: rapidminer-aihub
@@ -73,7 +73,7 @@ entries:
     version: 2025.1.1
   - apiVersion: v2
     appVersion: 2025.1.0
-    created: "2026-11-24T11:51:23.558640394Z"
+    created: "2026-12-14T14:25:00.404956+01:00"
     description: A Helm chart for Altair AiHub
     digest: ac1d974a6bb0c7fa622e2b3fa1ac510f2aa57487382dc63b86b58fe20af30c52
     name: rapidminer-aihub
@@ -83,7 +83,7 @@ entries:
     version: 2025.1.0
   - apiVersion: v2
     appVersion: 2025.0.1
-    created: "2026-11-24T11:51:23.554061939Z"
+    created: "2026-12-14T14:25:00.398412+01:00"
     description: A Helm chart for Altair AiHub
     digest: 08f0816a367fbd27838c63a20190c2daf1aa2e97e6b35adcec59cae192fbf1e7
     name: rapidminer-aihub
@@ -93,7 +93,7 @@ entries:
     version: 2025.0.1
   - apiVersion: v2
     appVersion: 2025.0.0
-    created: "2026-11-24T11:51:23.548507924Z"
+    created: "2026-12-14T14:25:00.390628+01:00"
     description: A Helm chart for Altair AiHub
     digest: b24d615106fead6725f2f28382c1720f997714b4915c6a02bf0f5cf426893d9f
     name: rapidminer-aihub
@@ -103,7 +103,7 @@ entries:
     version: 2025.0.0
   - apiVersion: v2
     appVersion: 2024.1.2
-    created: "2026-11-24T11:51:23.543996747Z"
+    created: "2026-12-14T14:25:00.383788+01:00"
     description: A Helm chart for Altair AiHub
     digest: 6b46107401257b0ba0890a51665b1c65e1cb4dcb843dc6c1484ae2c9cf8d0e48
     name: rapidminer-aihub
@@ -113,7 +113,7 @@ entries:
     version: 2024.1.2
   - apiVersion: v2
     appVersion: 2024.1.1
-    created: "2026-11-24T11:51:23.539340624Z"
+    created: "2026-12-14T14:25:00.3759+01:00"
     description: A Helm chart for Altair AiHub
     digest: a7f25d53c5f766dcfa188b8bae71e5a1b14ad0d1cd49feb10b69e1f4264e7863
     name: rapidminer-aihub
@@ -123,7 +123,7 @@ entries:
     version: 2024.1.1
   - apiVersion: v2
     appVersion: 2024.1.0
-    created: "2026-11-24T11:51:23.535192704Z"
+    created: "2026-12-14T14:25:00.370361+01:00"
     description: A Helm chart for Altair AiHub
     digest: 6d3a1736b713c74e005bf75b00d02bc431acfafc0e5f99fcef177bd090c5a135
     name: rapidminer-aihub
@@ -133,7 +133,7 @@ entries:
     version: 2024.1.0
   - apiVersion: v2
     appVersion: 2024.0.3
-    created: "2026-11-24T11:51:23.530270194Z"
+    created: "2026-12-14T14:25:00.3638+01:00"
     description: A Helm chart for Altair AiHub
     digest: e3755af4a133b1979d11e7c55a5017e8464ebd63176f5bd8c65d955fe5ec21b3
     name: rapidminer-aihub
@@ -143,7 +143,7 @@ entries:
     version: 2024.0.3
   - apiVersion: v2
     appVersion: 2024.0.1
-    created: "2026-11-24T11:51:23.526301548Z"
+    created: "2026-12-14T14:25:00.356978+01:00"
     description: A Helm chart for Altair AiHub
     digest: 40615c5dd4b9567a42c124a38634ab99816a4d019456b263794f4b4ee78d3d79
     name: rapidminer-aihub
@@ -153,7 +153,7 @@ entries:
     version: 2024.0.1
   - apiVersion: v2
     appVersion: 2024.0.0
-    created: "2026-11-24T11:51:23.522510587Z"
+    created: "2026-12-14T14:25:00.350708+01:00"
     description: A Helm chart for Altair AiHub
     digest: 75c851d93e38659ed85e5704cea33f7c3b1f32288a93c6ef1db9acf2721b85c0
     name: rapidminer-aihub
@@ -163,7 +163,7 @@ entries:
     version: 2024.0.0
   - apiVersion: v2
     appVersion: 10.3.2
-    created: "2026-11-24T11:51:23.518108759Z"
+    created: "2026-12-14T14:25:00.342855+01:00"
     description: A Helm chart for RapidMiner AiHub
     digest: 035a78a75e16c51db5e8e6b32415fa7d3993db6605006494bfba5bf4d7b1c974
     name: rapidminer-aihub
@@ -173,7 +173,7 @@ entries:
     version: 10.3.2
   - apiVersion: v2
     appVersion: 10.3.1
-    created: "2026-11-24T11:51:23.514476156Z"
+    created: "2026-12-14T14:25:00.33499+01:00"
     description: A Helm chart for RapidMiner AiHub
     digest: 0a7dd0a9454504d93c342bca4652b1c1ccc5d6d6c0d6b338abe8add88d6c0262
     name: rapidminer-aihub
@@ -181,4 +181,4 @@ entries:
     urls:
     - https://rapidminer.github.io/charts/rapidminer-aihub-10.3.1.tgz
     version: 10.3.1
-generated: "2026-11-24T11:51:23.509857826Z"
+generated: "2026-12-14T14:25:00.324637+01:00"
